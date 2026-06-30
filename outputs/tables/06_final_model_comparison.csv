@@ -1,0 +1,6 @@
+Model,MAE,RMSE,MAPE
+Naive,"4493,8","5149,4","20,42"
+Seasonal Naive,"6781,8","6886,1","32,81"
+Prophet (univariate),"1940,8","2334,2","8,95"
+Prophet + Exports,"1454,3","1910,4","6,52"
+Prophet + Exports + IDI,"1442,4","1850,8","6,59"
